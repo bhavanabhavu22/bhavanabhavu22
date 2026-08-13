@@ -88,34 +88,7 @@ Currently, I'm combining **Java + DSA + React + Web Development** to turn ideas 
 </tr>
 </table>
 
-## 🧠 My Current Developer Mindset
-
-```text
-                    ┌───────────────────┐
-                    │   BUILD SOMETHING │
-                    └─────────┬─────────┘
-                              ↓
-                    ┌───────────────────┐
-                    │   FACE A BUG      │
-                    └─────────┬─────────┘
-                              ↓
-                    ┌───────────────────┐
-                    │   DEBUG + LEARN   │
-                    └─────────┬─────────┘
-                              ↓
-                    ┌───────────────────┐
-                    │   UNDERSTAND WHY  │
-                    └─────────┬─────────┘
-                              ↓
-                    ┌───────────────────┐
-                    │    BUILD BETTER   │
-                    └───────────────────┘
-```
-
-I'm trying to understand **why something works**, not just make it work.
-
----
-
+=
 
 
 
