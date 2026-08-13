@@ -88,48 +88,6 @@ Currently, I'm combining **Java + DSA + React + Web Development** to turn ideas 
 </tr>
 </table>
 
----
-
-## 🚀 Things I've Built
-
-### 💄 Beauty Bliss
-
-**A cosmetics e-commerce experience built with React.**
-
-I built this project to practice turning a design idea into an interactive application.
-
-**What I worked on:**
-
-`Product UI` → `Categories` → `Product Interaction` → `Add to Cart` → `Cart Experience`
-
-**Built with:** React • JavaScript • HTML • CSS • Vite
-
-🔗 [Explore Beauty Bliss](https://github.com/bhavanabhavu22/Beauty-Bliss)
-
----
-
-### 🧠 LEETCODE
-
-Coding isn't only about writing code — it's about learning **how to think**.
-
-I'm using Java to practice Data Structures & Algorithms and improve my problem-solving ability.
-
-**Currently practicing:**
-
-`Arrays` • `Hashing` • `Two Pointers` • `Sliding Window` • `Binary Search` • `Linked Lists` • `Trees` • `Stack & Queue`
-
-🔗 [Explore my DSA solutions](https://github.com/bhavanabhavu22/LEETCODE)
-
----
-
-### 🛍️ SHOPPING_MALL
-
-Another step in my web-development journey — building shopping functionality and understanding how different pieces of a web application work together.
-
-🔗 [Explore Shopping Mall](https://github.com/bhavanabhavu22/SHOPPING_MALL)
-
----
-
 ## 🧠 My Current Developer Mindset
 
 ```text
