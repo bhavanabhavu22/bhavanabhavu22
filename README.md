@@ -158,55 +158,8 @@ I'm trying to understand **why something works**, not just make it work.
 
 ---
 
-## 📍 Where I Am Right Now
 
-```text
-                    K BHAVANA
-                        │
-        ┌───────────────┼───────────────┐
-        ↓               ↓               ↓
-      JAVA            REACT            DSA
-        │               │               │
-        ↓               ↓               ↓
-   Programming      UI Building    Problem Solving
-        │               │               │
-        └───────────────┼───────────────┘
-                        ↓
-                 FULL STACK
-                 DEVELOPMENT
-```
 
-My current focus is turning these individual skills into **complete, real-world applications**.
-
----
-
-## 🎯 What's Next?
-
-* 🚀 Build stronger full-stack applications
-* ☕ Deepen Java and Spring Boot
-* 🧠 Become stronger at DSA and problem solving
-* ⚛️ Improve React development
-* 🗄️ Strengthen database and API knowledge
-* 💼 Prepare for software development opportunities
-* 🌱 Keep learning through projects rather than only tutorials
-
----
-
-## 📂 My GitHub
-
-This profile is more than a collection of repositories.
-
-It's my **development timeline**.
-
-Every project represents something I learned.
-Every bug represents something I understood.
-Every DSA problem represents another problem-solving skill.
-
-**The goal isn't to have the biggest repository list.**
-
-**The goal is to keep getting better.**
-
----
 
 ## 🤝 Let's Connect
 
