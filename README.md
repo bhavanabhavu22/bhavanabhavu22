@@ -1,176 +1,221 @@
-# 👋 Hi, I'm K Bhavana
+# 👋 Hey, I'm K Bhavana
 
-### 💻 Full Stack Developer | Java | React | JavaScript | DSA
+### `building → breaking → debugging → learning → building again`
 
-> 🎯 Building real-world applications • 🧠 Solving problems • 🚀 Learning by building
+**B.Tech Student • Full Stack Developer in Progress • Java & React • DSA**
 
----
-
-## 🧑‍💻 About Me
-
-I'm a B.Tech student and aspiring **Full Stack Developer** passionate about creating responsive, user-friendly and practical web applications.
-
-* 💻 Interested in **Full Stack Web Development**
-* ⚛️ Building applications using **React and JavaScript**
-* ☕ Developing my programming skills with **Java**
-* 🧠 Practicing **Data Structures & Algorithms**
-* 🚀 Building projects to gain real-world development experience
-* 🌱 Continuously learning new technologies and improving my skills
-* 🎯 Preparing for software development opportunities
+I don't want to just learn technologies — **I want to build with them.**
 
 ---
 
-## 🛠️ Tech Stack
+## 🧩 Who am I?
 
-### 💻 Programming & Web Development
+I'm a final-year Computer Science student working toward becoming a **Full Stack Developer**.
 
-**Java** • **JavaScript** • **HTML5** • **CSS3**
+My learning path has been simple:
 
-### ⚛️ Frontend
+```text
+Learn something
+      ↓
+Build something
+      ↓
+Get stuck
+      ↓
+Debug it
+      ↓
+Understand it
+      ↓
+Build it better
+```
 
-**React** • **Vite** • **Responsive Web Design**
-
-### ☕ Backend
-
-**Java** • **Spring Boot**
-
-### 🗄️ Database
-
-**PostgreSQL** • **MongoDB**
-
-### 🔧 Tools & Technologies
-
-**Git** • **GitHub** • **Postman** • **VS Code** • **IntelliJ IDEA**
-
----
-
-## 🚀 Featured Projects
-
-### 💄 Beauty Bliss — Cosmetics E-Commerce
-
-A modern cosmetics e-commerce application built with React.
-
-**Features:**
-
-* 🛍️ Product browsing
-* 📂 Product categories
-* 🛒 Add to Cart functionality
-* 🧾 Cart management
-* 📱 Responsive user interface
-* ⚡ Interactive React components
-
-**Technologies:** React • JavaScript • HTML • CSS • Vite
+Currently, I'm combining **Java + DSA + React + Web Development** to turn ideas into working applications.
 
 ---
 
-### 🏬 Shopping Mall
+## ⚡ What I'm Building My Skills Around
 
-An e-commerce project focused on creating an interactive shopping experience with product browsing and shopping functionality.
+<table>
+<tr>
+<td width="50%">
 
-**Technologies:** HTML • CSS • JavaScript
+### 🎨 Frontend
 
----
+* HTML5
+* CSS3
+* JavaScript
+* React
+* Vite
+* Responsive UI
 
-### 🧠 LeetCode & DSA
+</td>
 
-A collection of my Data Structures and Algorithms practice solutions.
+<td width="50%">
 
-**Topics I practice:**
+### ☕ Programming
 
-* Arrays
-* Strings
-* Hashing
-* Two Pointers
-* Sliding Window
-* Binary Search
-* Linked Lists
-* Stack & Queue
-* Trees
+* Java
+* Object-Oriented Programming
+* Data Structures
+* Algorithms
 * Problem Solving
 
-**Language:** Java
+</td>
+</tr>
+
+<tr>
+<td>
+
+### 🔧 Development
+
+* Git
+* GitHub
+* Postman
+* VS Code
+* IntelliJ IDEA
+
+</td>
+
+<td>
+
+### 🗄️ Backend & Data
+
+* Spring Boot
+* PostgreSQL
+* MongoDB
+* REST API concepts
+
+</td>
+</tr>
+</table>
 
 ---
 
-### ☕ Java Projects
+## 🚀 Things I've Built
 
-A collection of Java programming practice and development projects focused on strengthening programming fundamentals and problem-solving skills.
+### 💄 Beauty Bliss
 
-**Technologies:** Java • OOP • Data Structures & Algorithms
+**A cosmetics e-commerce experience built with React.**
 
----
+I built this project to practice turning a design idea into an interactive application.
 
-## 🧠 Problem Solving
+**What I worked on:**
 
-I regularly practice coding problems to improve my:
+`Product UI` → `Categories` → `Product Interaction` → `Add to Cart` → `Cart Experience`
 
-* 🔹 Logical thinking
-* 🔹 Problem-solving skills
-* 🔹 Algorithm design
-* 🔹 Time and space complexity
-* 🔹 Java programming
-* 🔹 Technical interview preparation
+**Built with:** React • JavaScript • HTML • CSS • Vite
+
+🔗 [Explore Beauty Bliss](https://github.com/bhavanabhavu22/Beauty-Bliss)
 
 ---
 
-## 📚 Currently Learning
+### 🧠 LEETCODE
+
+Coding isn't only about writing code — it's about learning **how to think**.
+
+I'm using Java to practice Data Structures & Algorithms and improve my problem-solving ability.
+
+**Currently practicing:**
+
+`Arrays` • `Hashing` • `Two Pointers` • `Sliding Window` • `Binary Search` • `Linked Lists` • `Trees` • `Stack & Queue`
+
+🔗 [Explore my DSA solutions](https://github.com/bhavanabhavu22/LEETCODE)
+
+---
+
+### 🛍️ SHOPPING_MALL
+
+Another step in my web-development journey — building shopping functionality and understanding how different pieces of a web application work together.
+
+🔗 [Explore Shopping Mall](https://github.com/bhavanabhavu22/SHOPPING_MALL)
+
+---
+
+## 🧠 My Current Developer Mindset
 
 ```text
-Java
-  ↓
-Data Structures & Algorithms
-  ↓
-React & JavaScript
-  ↓
-Spring Boot
-  ↓
-Full Stack Development
+                    ┌───────────────────┐
+                    │   BUILD SOMETHING │
+                    └─────────┬─────────┘
+                              ↓
+                    ┌───────────────────┐
+                    │   FACE A BUG      │
+                    └─────────┬─────────┘
+                              ↓
+                    ┌───────────────────┐
+                    │   DEBUG + LEARN   │
+                    └─────────┬─────────┘
+                              ↓
+                    ┌───────────────────┐
+                    │   UNDERSTAND WHY  │
+                    └─────────┬─────────┘
+                              ↓
+                    ┌───────────────────┐
+                    │    BUILD BETTER   │
+                    └───────────────────┘
 ```
 
----
-
-## 🎯 My Goals
-
-* 🚀 Build production-ready full-stack applications
-* 🧠 Become stronger in Data Structures & Algorithms
-* ☕ Improve Java and Spring Boot development
-* 💻 Build high-quality real-world projects
-* 🤝 Contribute to open-source projects
-* 💼 Start my career as a Software / Full Stack Developer
+I'm trying to understand **why something works**, not just make it work.
 
 ---
 
-## 📊 My GitHub Journey
+## 📍 Where I Am Right Now
 
 ```text
-💻 Projects        → Building real-world applications
-🧠 DSA             → Improving problem-solving skills
-⚛️ React            → Developing modern user interfaces
-☕ Java             → Strengthening backend & programming skills
-🔧 Git & GitHub     → Version control & collaboration
-🚀 Full Stack       → Growing toward complete application development
+                    K BHAVANA
+                        │
+        ┌───────────────┼───────────────┐
+        ↓               ↓               ↓
+      JAVA            REACT            DSA
+        │               │               │
+        ↓               ↓               ↓
+   Programming      UI Building    Problem Solving
+        │               │               │
+        └───────────────┼───────────────┘
+                        ↓
+                 FULL STACK
+                 DEVELOPMENT
 ```
 
----
-
-## 🤝 Connect With Me
-
-**GitHub:** @bhavanabhavu22
-
-**LinkedIn:** Bhavana
-
-**Email:** [bhavanakallibandla@gmail.com](mailto:bhavanakallibandla@gmail.com)
+My current focus is turning these individual skills into **complete, real-world applications**.
 
 ---
 
-## ✨ A Little About My Journey
+## 🎯 What's Next?
 
-> "I believe the best way to learn development is by building, breaking, fixing, and building again."
-
-I'm continuously working on my technical skills, solving coding problems, and creating projects that help me become a better developer.
+* 🚀 Build stronger full-stack applications
+* ☕ Deepen Java and Spring Boot
+* 🧠 Become stronger at DSA and problem solving
+* ⚛️ Improve React development
+* 🗄️ Strengthen database and API knowledge
+* 💼 Prepare for software development opportunities
+* 🌱 Keep learning through projects rather than only tutorials
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+## 📂 My GitHub
 
-**Feel free to explore my repositories and follow my development journey.**
+This profile is more than a collection of repositories.
+
+It's my **development timeline**.
+
+Every project represents something I learned.
+Every bug represents something I understood.
+Every DSA problem represents another problem-solving skill.
+
+**The goal isn't to have the biggest repository list.**
+
+**The goal is to keep getting better.**
+
+---
+
+## 🤝 Let's Connect
+
+📧 **Email:** [bhavanakallibandla@gmail.com](mailto:bhavanakallibandla@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/kbhavana123](https://www.linkedin.com/in/kbhavana123/)
+
+🐙 **GitHub:** [github.com/bhavanabhavu22](https://github.com/bhavanabhavu22)
+
+---
+
+### `Still learning. Still building. Still improving. 🚀`
